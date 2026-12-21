@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasia &amp; Santiago — Nuestra Boda · 20 Aniversario · 26 de junio de 2027</title>
+  <meta name="description" content="Celebramos nuestra boda y 20 aniversario el sábado 26 de junio de 2027 en la Barraca Fang i Pallús, El Palmar (Valencia).">
+  <meta name="theme-color" content="#FAF7F2">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23FAF7F2' stroke='%23E5DCD0' stroke-width='2'/%3E%3Cpath d='M10 48 Q32 34 54 44' fill='none' stroke='%23A03A2B' stroke-width='2.5'/%3E%3Ctext x='32' y='34' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='24' fill='%232A231D'%3E%26amp;%3C/text%3E%3C/svg%3E">
+
+  <!-- Tipografías editoriales con soporte completo ES / VA / PL (Latin Extended) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Textura sutil de papel editorial (scrolltide.co craft) -->
+  <div class="paper-grain-overlay" aria-hidden="true"></div>
+
+  <!-- Barra superior de progreso de lectura en hilo rojo -->
+  <div class="reading-thread" aria-hidden="true">
+    <div class="reading-thread-bar" id="reading-progress"></div>
+  </div>
+
+  <!-- CABECERA: Centered Brand Split Rail (navbar.gallery) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-grid">
+      <nav class="nav-left" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#plan" class="nav-link" data-section="plan" data-i18n="nav.plan">Plan del día</a></li>
+          <li><a href="#ubicacion" class="nav-link" data-section="ubicacion" data-i18n="nav.location">Ubicación</a></li>
+          <li><a href="#dress-code" class="nav-link" data-section="dress-code" data-i18n="nav.dress">Dress code</a></li>
+          <li><a href="#viaje" class="nav-link" data-section="viaje" data-i18n="nav.travel">Alojamiento y Albufera</a></li>
+        </ul>
+      </nav>
+
+      <a href="#inicio" class="brand" aria-label="Kasia &amp; Santiago — Inicio">
+        <span class="brand-names">Kasia <span class="brand-amp">&amp;</span> Santiago</span>
+      </a>
+
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="va" aria-pressed="false">VA</button>
+          <button type="button" class="lang-btn" data-lang="pl" aria-pressed="false">PL</button>
+        </div>
+
+        <a href="#rsvp" class="btn-nav-rsvp" data-i18n="nav.rsvp">Asistencia</a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú">
+          <span class="menu-toggle-label" data-i18n="nav.menu">Menú</span>
+          <span class="menu-toggle-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MENÚ MÓVIL EDITORIAL FULL-SCREEN (navbar.gallery) -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner container">
+      <div class="mobile-drawer-meta">
+        <span data-i18n="hero.eyebrow">Nuestra boda · 20 aniversario · 2007 – 2027</span>
+      </div>
+      <nav aria-label="Menú móvil">
+        <ul class="mobile-nav-list">
+          <li><a href="#inicio" class="mobile-nav-link"><span class="idx">00</span><span data-i18n="nav.home">Inicio</span></a></li>
+          <li><a href="#bienvenida" class="mobile-nav-link"><span class="idx">01</span><span data-i18n="welcome.title">Bienvenidos</span></a></li>
+          <li><a href="#plan" class="mobile-nav-link"><span class="idx">02</span><span data-i18n="nav.plan">Plan del día</span></a></li>
+          <li><a href="#ubicacion" class="mobile-nav-link"><span class="idx">03</span><span data-i18n="nav.location">Ubicación</span></a></li>
+          <li><a href="#como-llegar" class="mobile-nav-link"><span class="idx">04</span><span data-i18n="gettingThere.title">Cómo llegar</span></a></li>
+          <li><a href="#dress-code" class="mobile-nav-link"><span class="idx">05</span><span data-i18n="nav.dress">Dress code</span></a></li>
+          <li><a href="#viaje" class="mobile-nav-link"><span class="idx">06</span><span data-i18n="nav.travel">Alojamiento y Albufera</span></a></li>
+          <li><a href="#regalos" class="mobile-nav-link"><span class="idx">07</span><span data-i18n="nav.gifts">Regalos</span></a></li>
+          <li><a href="#fotos" class="mobile-nav-link"><span class="idx">08</span><span data-i18n="photos.title">Fotos del día</span></a></li>
+          <li><a href="#rsvp" class="mobile-nav-link mobile-nav-link-accent"><span class="idx">09</span><span data-i18n="nav.rsvp">Asistencia</span></a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <span data-i18n="hero.cardVenue">Barraca Fang i Pallús · El Palmar, Valencia</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. PORTADA / HERO CON CANVAS INTERACTIVO DE HILO ROJO + FOTO PRINCIPAL -->
+    <section id="inicio" class="hero">
+      <canvas id="threads-canvas" class="threads-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-stack">
+        <div class="hero-layout">
+          <div class="hero-primary">
+            <div class="eyebrow-row reveal-up">
+              <span class="red-hairline" aria-hidden="true"></span>
+              <p class="eyebrow" data-i18n="hero.eyebrow">Nuestra boda · 20 aniversario · 2007 – 2027</p>
+            </div>
+
+            <h1 class="hero-title" id="hero-title">
+              <span class="title-line"><span class="title-line-inner">Kasia <em class="hero-amp">&amp;</em></span></span>
+              <span class="title-line"><span class="title-line-inner">Santiago</span></span>
+            </h1>
+
+            <p class="hero-subtitle reveal-up" data-i18n="hero.subtitle">26 de junio de 2027 · El Palmar, Valencia</p>
+            <p class="hero-meta reveal-up" data-i18n="hero.meta">Nos casamos y celebramos veinte años juntos en el corazón de la Albufera.</p>
+
+            <div class="hero-actions reveal-up">
+              <a href="#rsvp" class="btn-curtain magnet-target" id="hero-cta-rsvp">
+                <span class="btn-text" data-i18n="hero.ctaRsvp">Confirmar asistencia</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="#plan" class="btn-editorial-roll">
+                <span class="roll-window">
+                  <span class="roll-track">
+                    <span data-i18n="hero.ctaPlan">Ver horario</span>
+                    <span aria-hidden="true" data-i18n="hero.ctaPlan">Ver horario</span>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna derecha del Hero: Sello circular rotatorio + Tarjeta 3D Tilted -->
+          <aside class="hero-aside reveal-up">
+            <div class="circular-seal" aria-hidden="true">
+              <svg viewBox="0 0 140 140" class="seal-svg">
+                <defs>
+                  <path id="seal-circle-path" d="M 70,70 m -52,0 a 52,52 0 1,1 104,0 a 52,52 0 1,1 -104,0" />
+                </defs>
+                <text class="seal-text">
+                  <textPath href="#seal-circle-path" id="seal-textpath">NUESTRA BODA · 20 ANIVERSARIO · EL PALMAR · 26·06·27 · </textPath>
+                </text>
+              </svg>
+              <span class="seal-center">&amp;</span>
+            </div>
+
+            <!-- Tarjeta 3D interactiva (reactbits Tilted Card) -->
+            <div class="hero-card tilted-card" data-tilt>
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <div class="hero-card-inner">
+                <div class="hero-card-top">
+                  <span class="mono-tag">EL PALMAR · ALBUFERA</span>
+                  <span class="mono-tag mono-accent">12:00 — 22:15 H</span>
+                </div>
+
+                <div class="hero-card-date">
+                  <span class="card-date-display" data-i18n="hero.cardDate">Sábado, 26 de junio de 2027</span>
+                  <span class="card-venue" data-i18n="hero.cardVenue">Barraca Fang i Pallús · El Palmar, Valencia</span>
+                </div>
+
+                <!-- Cuenta atrás editorial con dígitos tabulares -->
+                <div class="countdown" id="wedding-countdown" aria-label="Cuenta atrás">
+                  <div class="countdown-cell">
+                    <span class="countdown-num" id="cd-days">---</span>
+                    <span class="countdown-label" data-i18n="countdown.days">días</span>
+                  </div>
+                  <div class="countdown-cell">
+                    <span class="countdown-num" id="cd-hours">--</span>
+                    <span class="countdown-label" data-i18n="countdown.hours">horas</span>
+                  </div>
+                  <div class="countdown-cell">
+                    <span class="countdown-num" id="cd-mins">--</span>
+                    <span class="countdown-label" data-i18n="countdown.mins">min</span>
+                  </div>
+                </div>
+
+                <div class="hero-card-note">
+                  <span class="note-dot" aria-hidden="true"></span>
+                  <span data-i18n="hero.cardNote">Celebración solo para adultos · Smart-casual sobre césped</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <figure class="hero-photo-frame reveal-up">
+          <img
+            src="images/couple-boardwalk.jpg"
+            alt="Kasia y Santiago caminando de la mano por una pasarela de madera entre juncos"
+            data-i18n-alt="photos.altBoardwalk"
+            class="hero-photo"
+            width="2000"
+            height="1333"
+            fetchpriority="high"
+            decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- CINTA EDITORIAL CINÉTICA LIGADA AL SCROLL (reactbits Scroll Velocity + scrolltide) -->
+    <div class="velocity-band" aria-hidden="true">
+      <div class="velocity-track" id="velocity-track">
+        <span class="velocity-chunk" data-i18n="marquee.line">NUESTRA BODA · 20 ANIVERSARIO · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · ARROCES · TARDEO · ORXATA · 26 JUNIO 2027 ·&nbsp;</span>
+        <span class="velocity-chunk" data-i18n="marquee.line">NUESTRA BODA · 20 ANIVERSARIO · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · ARROCES · TARDEO · ORXATA · 26 JUNIO 2027 ·&nbsp;</span>
+        <span class="velocity-chunk" data-i18n="marquee.line">NUESTRA BODA · 20 ANIVERSARIO · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · ARROCES · TARDEO · ORXATA · 26 JUNIO 2027 ·&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- 2. BIENVENIDA Y AVISO SOLO ADULTOS (Scroll Reveal palabra a palabra) -->
+    <section id="bienvenida" class="section section-white">
+      <div class="container editorial-split">
+        <div class="section-label-col reveal-up">
+          <span class="chapter-num">01</span>
+          <h2 class="section-heading" data-i18n="welcome.title">Bienvenidos</h2>
+          <p class="chapter-coord">VLC 39°28'N &harr; WAW 52°13'N</p>
+
+          <figure class="editorial-portrait">
+            <img
+              src="images/couple-sunset.jpg"
+              alt="Kasia y Santiago de espaldas cogidos de la mano al atardecer"
+              data-i18n-alt="photos.altSunset"
+              width="1333"
+              height="2000"
+              loading="lazy"
+              decoding="async">
+          </figure>
+        </div>
+
+        <div class="section-content-col">
+          <p class="welcome-statement scroll-reveal-text" id="welcome-statement" data-i18n="welcome.body">
+            Veinte años después de empezar este camino entre Valencia y Varsovia, queremos celebrarlo como se merece: casándonos y brindando con nuestra familia y amigos en la Albufera, sin prisas, entre arrozales, música y buena mesa.
+          </p>
+
+          <div class="notice-editorial reveal-up" role="note">
+            <div class="notice-tag" data-i18n="welcome.adultsTag">Nota importante</div>
+            <p class="notice-text">
+              <strong data-i18n="welcome.adultsTitle">Evento solo para adultos:</strong>
+              <span data-i18n="welcome.adultsBody">Queremos que disfrutéis del día al máximo; por logística del espacio, esta celebración es sin niños.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PLAN DEL DÍA (Columna izquierda sticky + Hilo rojo trazado al hacer scroll) -->
+    <section id="plan" class="section section-alabaster">
+      <div class="container timeline-grid">
+        <div class="timeline-sticky">
+          <span class="chapter-num">02</span>
+          <h2 class="section-heading" data-i18n="plan.title">Plan del día</h2>
+          <p class="section-intro" data-i18n="plan.intro">
+            Sábado, 26 de junio de 2027 · Horario de 12:00 h a 22:00 h (vuelta en bus a las 22:15 h).
+          </p>
+
+          <div class="active-moment-box" aria-live="polite">
+            <span class="mono-tag" data-i18n="plan.nowViewing">Momento destacado</span>
+            <div class="active-moment-time" id="active-moment-time">12:00 h</div>
+            <div class="active-moment-title" id="active-moment-title" data-i18n="plan.t1200Title">Llegada</div>
+          </div>
+        </div>
+
+        <div class="timeline-track-wrap">
+          <!-- Hilo vertical que se dibuja en rojo según el scroll -->
+          <div class="timeline-rail" aria-hidden="true">
+            <div class="timeline-rail-fill" id="timeline-rail-fill"></div>
+          </div>
+
+          <ol class="timeline" id="schedule-timeline">
+            <li class="timeline-item is-active" data-time="12:00 h" data-title-key="plan.t1200Title">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="time">12:00 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1200Title">Llegada</h3>
+                <p data-i18n="plan.t1200Desc">Recepción de invitados en la Barraca Fang i Pallús.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="12:30 h" data-title-key="plan.t1230Title">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="time">12:30 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1230Title">Bienvenida y unas palabras</h3>
+                <p data-i18n="plan.t1230Desc">Nos juntamos todos para celebrarlo: compartirán unas palabras algunos amigos y nosotros mismos.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="13:30 h" data-title-key="plan.t1330Title">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="time">13:30 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1330Title">Cóctel con degustación de arroces</h3>
+                <p data-i18n="plan.t1330Desc">Comida en formato cóctel con degustación de arroces valencianos.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="15:00 h" data-title-key="plan.t1500Title">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="time">15:00 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1500Title">Tardeo, música y baile</h3>
+                <p data-i18n="plan.t1500Desc">Comienza el tardeo con buena música y baile.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="19:00 h" data-title-key="plan.t1900Title">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="time">19:00 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t1900Title">¿Has probado la orxata?</h3>
+                <p data-i18n="plan.t1900Desc">Parada refrescante con horchata tradicional.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="21:00 h" data-title-key="plan.t2100Title">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="time">21:00 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t2100Title">Resopón</h3>
+                <p data-i18n="plan.t2100Desc">Algo para recargar energías antes del cierre.</p>
+              </div>
+            </li>
+            <li class="timeline-item" data-time="22:15 h" data-title-key="plan.t2215Title">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="time">22:15 h</span>
+              <div class="event-detail">
+                <h3 data-i18n="plan.t2215Title">Bus de vuelta</h3>
+                <p data-i18n="plan.t2215Desc">Salida del autobús de regreso hacia Valencia.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. UBICACIÓN -->
+    <section id="ubicacion" class="section section-white">
+      <div class="container">
+        <div class="location-header-row reveal-up">
+          <div>
+            <span class="chapter-num">03</span>
+            <h2 class="section-heading" data-i18n="location.title">Ubicación</h2>
+            <p class="venue-name-display">Barraca Fang i Pallús - Club Alcatí</p>
+            <p class="venue-address" data-i18n="location.address">Carretera del Palmar, 11 · Poblados del Sur · 46012 València</p>
+          </div>
+          <div class="location-cta-wrap">
+            <a href="https://maps.app.goo.gl/sRr7238iVM1TorMk7" target="_blank" rel="noopener noreferrer" class="btn-curtain magnet-target">
+              <span class="btn-text" data-i18n="location.btnVenue">Abrir en Google Maps</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="location-media-grid">
+          <figure class="venue-photo-frame reveal-up">
+            <img
+              src="images/barraca.jpg"
+              alt="Barraca Fang i Pallús rodeada de césped, palmeras y agua en El Palmar"
+              data-i18n-alt="photos.altBarraca"
+              class="venue-photo"
+              width="2000"
+              height="1333"
+              loading="lazy"
+              decoding="async">
+            <figcaption class="venue-photo-caption" data-i18n="location.photoCaption">Barraca Fang i Pallús · El Palmar</figcaption>
+          </figure>
+
+          <div class="map-frame map-frame-live map-frame-matched">
+            <iframe
+              class="map-embed map-embed-tall"
+              title="Ubicación de Barraca Fang i Pallús - Club Alcatí"
+              data-i18n-title="location.iframeTitle"
+              src="https://maps.google.com/maps?q=39.3145921,-0.3179373&amp;z=16&amp;output=embed"
+              width="100%"
+              height="100%"
+              loading="eager"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CÓMO LLEGAR (3 OPCIONES EN TARJETAS INDEPENDIENTES) -->
+    <section id="como-llegar" class="section section-alabaster">
+      <div class="container">
+        <div class="section-header-row reveal-up">
+          <div>
+            <span class="chapter-num">04</span>
+            <h2 class="section-heading" data-i18n="gettingThere.title">Cómo llegar</h2>
+            <p class="section-intro" data-i18n="gettingThere.intro">Tres opciones para llegar cómodamente a la Barraca Fang i Pallús.</p>
+          </div>
+        </div>
+
+        <div class="three-col-editorial">
+          <!-- Tarjeta 1: Vehículo propio + Parking -->
+          <article class="editorial-card mode-card reveal-up">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag" data-i18n="gettingThere.carTag">01 · COCHE</span>
+                <span class="status-tag status-tag-confirmed" data-i18n="status.confirmed">Confirmado</span>
+              </div>
+              <h3 data-i18n="gettingThere.carTitle">En tu propio vehículo</h3>
+              <p data-i18n="gettingThere.carBody">
+                Puedes aparcar en el pin del parking situado a escasos metros andando de la Barraca Fang i Pallús - Club Alcatí.
+              </p>
+              <p class="small-note" data-i18n="gettingThere.carCoords">Coordenadas del parking: 39.314592, -0.317937</p>
+            </div>
+            <div class="card-actions-stack">
+              <a href="https://maps.app.goo.gl/1GZ1zCu7ZxoaZ1V17" target="_blank" rel="noopener noreferrer" class="map-link-btn map-link-primary" data-i18n="gettingThere.btnParking">
+                Abrir Parking en Maps &rarr;
+              </a>
+              <a href="https://www.google.com/maps/dir/?api=1&amp;origin=39.3145921,-0.3179373&amp;destination=Barraca+Fang+i+Pall%C3%BAs+-+Club+Alcat%C3%AD,+Carretera+Palmar,+11,+46012+Val%C3%A8ncia&amp;travelmode=walking" target="_blank" rel="noopener noreferrer" class="map-link-btn" data-i18n="gettingThere.btnWalk">
+                Ruta a pie hasta la barraca &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2: Autobús público EMT línea 24 -->
+          <article class="editorial-card mode-card reveal-up">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag">02 · EMT</span>
+                <span class="status-tag status-tag-confirmed" data-i18n="status.line24">Línea 24</span>
+              </div>
+              <h3 data-i18n="gettingThere.emtTitle">Autobús público EMT</h3>
+              <p data-i18n="gettingThere.emtBody">
+                La línea 24 de la EMT de Valencia llega hasta El Palmar y os deja a unos 400 metros andando de la barraca.
+              </p>
+            </div>
+            <p class="small-note" data-i18n="gettingThere.emtNote">Opción cómoda si no queréis traer coche desde Valencia.</p>
+          </article>
+
+          <!-- Tarjeta 3: Autobús organizado -->
+          <article class="editorial-card mode-card reveal-up">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag">03 · BUS</span>
+                <span class="status-tag" data-i18n="status.rsvpCheck">Consulta en RSVP</span>
+              </div>
+              <h3 data-i18n="gettingThere.busTitle">Autobús organizado</h3>
+              <p data-i18n="gettingThere.busBody">
+                Estamos valorando organizar autobús ida y vuelta desde Valencia (regreso a las 22:15 h). Indícanos en el formulario si lo utilizarías.
+              </p>
+              <p class="small-note" data-i18n="gettingThere.busNote">Punto de recogida y hora de salida: por confirmar.</p>
+            </div>
+            <div class="card-actions-stack">
+              <a href="#rsvp" class="map-link-btn" data-i18n="gettingThere.btnRsvp">
+                Indicar en el RSVP &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DRESS CODE Y CONSEJOS -->
+    <section id="dress-code" class="section section-white">
+      <div class="container editorial-split">
+        <div class="section-label-col reveal-up">
+          <span class="chapter-num">05</span>
+          <h2 class="section-heading" data-i18n="dress.title">Dress code y consejos</h2>
+          <figure class="dress-photo-frame"><img src="images/dress-garden.jpg" alt="Jardín de césped bajo pinos y eucaliptos con mesas de madera junto a la Albufera" data-i18n-alt="photos.altGarden" width="1600" height="1066" loading="lazy" decoding="async"><figcaption class="dress-photo-caption" data-i18n="dress.photoCaption">Césped y sombra junto a la Albufera</figcaption></figure>
+        </div>
+
+        <div class="section-content-col">
+          <div class="dress-card reveal-up">
+            <div class="dress-header">
+              <span class="mono-tag" data-i18n="dress.styleLabel">Estilo</span>
+              <span class="dress-pill" data-i18n="dress.styleValue">Smart-casual y cómodo</span>
+            </div>
+            <p class="dress-body" data-i18n="dress.body">
+              El espacio tiene césped, así que recomendamos zapatos o zapatillas cómodas (evitar tacones finos). A finales de junio en Valencia es muy probable que haga mucho calor, así que lo más importante es que vengáis cómodos y frescos.
+            </p>
+            <div class="dress-chips">
+              <span class="dress-chip" data-i18n="dress.tip1">Tejidos frescos (lino, algodón)</span>
+              <span class="dress-chip" data-i18n="dress.tip2">Calzado cómodo para césped</span>
+              <span class="dress-chip" data-i18n="dress.tip3">Sin tacones finos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ALOJAMIENTO Y ALBUFERA -->
+    <section id="viaje" class="section section-alabaster">
+      <div class="container">
+        <div class="section-header-row reveal-up">
+          <div>
+            <span class="chapter-num">06</span>
+            <h2 class="section-heading" data-i18n="travel.title">Alojamiento y Albufera</h2>
+          </div>
+        </div>
+
+        <div class="two-col-editorial">
+          <article class="editorial-card mode-card reveal-up">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag" data-i18n="travel.stayTag">01 · ESTANCIA</span>
+                <span class="status-tag status-tag-confirmed" data-i18n="status.personalHelp">Estamos aquí</span>
+              </div>
+              <h3 data-i18n="travel.stayTitle">Alojamiento</h3>
+              <p data-i18n="travel.stayBody">
+                Para quienes viajáis desde lejos para acompañarnos, queremos que vuestra estancia en Valencia sea tan especial como el propio día. Escribidnos personalmente y os ayudaremos con mucho cariño a encontrar el rincón ideal, con las mejores ubicaciones y opciones.
+              </p>
+            </div>
+            <p class="small-note" data-i18n="travel.stayNote">Contadnos vuestras fechas y preferencias por WhatsApp y os recomendaremos los mejores lugares y precios.</p>
+          </article>
+
+          <article class="editorial-card mode-card reveal-up">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag">02 · ALBUFERA</span>
+                <span class="status-tag" data-i18n="status.rsvpCheck">Consulta en RSVP</span>
+              </div>
+              <h3 data-i18n="travel.boatTitle">Paseo en barca por la Albufera</h3>
+              <p data-i18n="travel.boatBody">
+                Estamos valorando organizar un paseo en barca por la Albufera ese mismo día por la tarde. De momento es una consulta: cuéntanos en el formulario si te apuntarías.
+              </p>
+              <p class="small-note" data-i18n="travel.boatNote">Horario exacto: por confirmar según interés.</p>
+            </div>
+            <div class="card-actions-stack">
+              <a href="#rsvp" class="map-link-btn" data-i18n="gettingThere.btnRsvp">
+                Indicar en el RSVP &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. REGALOS Y FOTOS -->
+    <section id="regalos" class="section section-white">
+      <div class="container">
+        <div class="two-col-editorial">
+          <article class="editorial-card reveal-up">
+            <span class="chapter-num">07</span>
+            <h2 class="card-heading" data-i18n="gifts.title">Regalos</h2>
+            <p data-i18n="gifts.body">
+              Vuestra presencia es el mejor regalo. Lo único que queremos es celebrar nuestra boda y estos 20 años juntos con vosotros.
+            </p>
+          </article>
+
+          <article class="editorial-card reveal-up" id="fotos">
+            <span class="chapter-num">08</span>
+            <h2 class="card-heading" data-i18n="photos.title">Fotos del día</h2>
+            <p data-i18n="photos.body">
+              Crearemos un álbum compartido en Google Fotos para que todos podamos subir y guardar los recuerdos del día.
+            </p>
+            <p class="small-note" data-i18n="photos.note">Enlace y código QR al álbum: lo compartiremos antes del evento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FORMULARIO DE ASISTENCIA (RSVP) -->
+    <section id="rsvp" class="section section-alabaster">
+      <div class="container rsvp-layout">
+        <div class="rsvp-intro-col reveal-up">
+          <span class="chapter-num">09</span>
+          <h2 class="section-heading" data-i18n="rsvp.title">Confirmar asistencia</h2>
+          <p class="section-intro" data-i18n="rsvp.intro">
+            Por favor, rellena este formulario para ayudarnos con la organización.
+          </p>
+          <div class="rsvp-side-meta">
+            <span class="red-hairline" aria-hidden="true"></span>
+            <p data-i18n="rsvp.sideNote">
+              Te llevará menos de un minuto. Si cambian tus planes más adelante, escríbenos por WhatsApp sin problema.
+            </p>
+          </div>
+        </div>
+
+        <form id="rsvp-form" class="rsvp-form reveal-up" novalidate>
+          <div class="form-group">
+            <label for="guest-name" class="field-label" data-i18n="rsvp.nameLabel">Nombre y apellidos *</label>
+            <input type="text" id="guest-name" name="guestName" required placeholder="Ej. Ana García" data-i18n-placeholder="rsvp.namePlaceholder" autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="guest-email" class="field-label" data-i18n="rsvp.emailLabel">Correo electrónico *</label>
+            <input type="email" id="guest-email" name="guestEmail" required placeholder="nombre@correo.com" data-i18n-placeholder="rsvp.emailPlaceholder" autocomplete="email">
+            <p class="field-hint" data-i18n="rsvp.emailHint">Solo lo usaremos para enviaros actualizaciones importantes del evento si las hubiera.</p>
+          </div>
+
+          <fieldset class="form-group">
+            <legend class="field-label" data-i18n="rsvp.attendingLegend">¿Vendrás a celebrarlo con nosotros? *</legend>
+            <div class="choice-grid">
+              <label class="choice-pill">
+                <input type="radio" name="attending" value="si" required>
+                <span class="choice-pill-ui" data-i18n="rsvp.attendingYes">Sí, allí estaré</span>
+              </label>
+              <label class="choice-pill">
+                <input type="radio" name="attending" value="no">
+                <span class="choice-pill-ui" data-i18n="rsvp.attendingNo">No podré asistir</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Campos que solo aplican si asiste -->
+          <div id="attending-details" class="conditional-block hidden">
+            <fieldset class="form-group">
+              <legend class="field-label" data-i18n="rsvp.companionLegend">¿Vienes con acompañante?</legend>
+              <div class="choice-grid choice-grid-compact">
+                <label class="choice-pill">
+                  <input type="radio" name="hasCompanion" value="no" checked>
+                  <span class="choice-pill-ui" data-i18n="common.no">No</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="hasCompanion" value="si">
+                  <span class="choice-pill-ui" data-i18n="common.yes">Sí</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group hidden" id="companion-name-group">
+              <label for="companion-name" class="field-label" data-i18n="rsvp.companionNameLabel">Nombre del acompañante *</label>
+              <input type="text" id="companion-name" name="companionName" placeholder="Nombre y apellidos" data-i18n-placeholder="rsvp.companionPlaceholder">
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-card">
+                <input type="checkbox" id="has-allergies" name="hasAllergies">
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span data-i18n="rsvp.allergiesCheck">Tengo alguna alergia o intolerancia (o mi acompañante)</span>
+              </label>
+            </div>
+
+            <div class="form-group hidden" id="allergies-details-group">
+              <label for="allergies-text" class="field-label" data-i18n="rsvp.allergiesLabel">Indícanos cuáles</label>
+              <textarea id="allergies-text" name="allergiesText" rows="3"></textarea>
+            </div>
+
+            <fieldset class="form-group">
+              <legend class="field-label" data-i18n="rsvp.busLegend">¿Utilizarías bus para ir desde Valencia al lugar del evento?</legend>
+              <div class="choice-grid choice-grid-compact">
+                <label class="choice-pill">
+                  <input type="radio" name="useBus" value="si">
+                  <span class="choice-pill-ui" data-i18n="common.yes">Sí</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="useBus" value="no">
+                  <span class="choice-pill-ui" data-i18n="common.no">No</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="field-label" data-i18n="rsvp.boatLegend">¿Harías un paseo en barca por la Albufera esa tarde?</legend>
+              <div class="choice-grid choice-grid-compact">
+                <label class="choice-pill">
+                  <input type="radio" name="boatTrip" value="si">
+                  <span class="choice-pill-ui" data-i18n="common.yes">Sí</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="boatTrip" value="no">
+                  <span class="choice-pill-ui" data-i18n="common.no">No</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <button type="submit" class="btn-curtain btn-submit magnet-target" id="rsvp-submit">
+            <span class="btn-text" data-i18n="rsvp.submit">Enviar respuesta</span>
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+
+          <div id="rsvp-feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 9. CONTACTO / DUDAS -->
+    <section id="contacto" class="section section-contact">
+      <div class="container contact-inner reveal-up">
+        <span class="red-hairline" aria-hidden="true"></span>
+        <h2 class="section-heading" data-i18n="contact.title">¿Alguna duda?</h2>
+        <p data-i18n="contact.body">Si tenéis cualquier pregunta, escribidnos directamente por WhatsApp.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Kasia <span class="brand-amp">&amp;</span> Santiago</div>
+      <p data-i18n="footer.text">Kasia &amp; Santiago · Nuestra Boda · 20 Aniversario · 26 de junio de 2027 · El Palmar, Valencia</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
