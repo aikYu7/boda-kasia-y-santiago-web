@@ -729,7 +729,7 @@ function initThreadsCanvas() {
   }
 
   function loop() {
-    if (!isVisible) {
+    if (!isVisible || flowMQ.matches) {
       rafId = null;
       return;
     }
@@ -769,10 +769,153 @@ function initThreadsCanvas() {
       { rootMargin: "200px 0px" }
     );
     observer.observe(hero);
+    flowMQ.addEventListener("change", () => {
+      if (!flowMQ.matches && isVisible && !rafId) loop();
+    });
     loop();
   } else {
     drawFrame(0);
   }
+}
+
+// 1b. Hilo rojo continuo que fluye por toda la página y se moldea con el scroll (móvil/tablet)
+const flowMQ = window.matchMedia("(max-width: 980px), (pointer: coarse)");
+
+function initFlowThread() {
+  const canvas = document.getElementById("flow-canvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+
+  const NODES = 42;
+  let w = 0;
+  let h = 0;
+  let lastW = 0;
+  let rafId = null;
+  let time = 0;
+  let lastScrollY = window.scrollY;
+  let scrollVel = 0;
+
+  const threads = [
+    { stroke: "rgba(160, 58, 43, 0.5)", lineWidth: 1.7, amp: 0.3, freq: 0.0042, speed: 0.5, phase: 0, drag: 1, x: new Float32Array(NODES), vx: new Float32Array(NODES) },
+    { stroke: "rgba(200, 123, 73, 0.3)", lineWidth: 1.1, amp: 0.36, freq: 0.0031, speed: 0.38, phase: 2.3, drag: 0.7, x: new Float32Array(NODES), vx: new Float32Array(NODES) }
+  ];
+
+  function nodeY(i) {
+    return (i / (NODES - 1)) * (h + 120) - 60;
+  }
+
+  // Forma de reposo: el hilo serpentea de lado a lado y su dibujo avanza con el scroll
+  function restX(th, i, t) {
+    const wy = nodeY(i) + window.scrollY * 0.6;
+    return (
+      w * 0.5 +
+      w * th.amp * Math.sin(wy * th.freq + th.phase + t * th.speed * 0.35) +
+      w * 0.07 * Math.sin(wy * th.freq * 2.4 - t * th.speed + th.phase)
+    );
+  }
+
+  function resetNodes() {
+    for (const th of threads) {
+      for (let i = 0; i < NODES; i++) {
+        th.x[i] = restX(th, i, time);
+        th.vx[i] = 0;
+      }
+    }
+  }
+
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = window.innerWidth;
+    h = window.innerHeight;
+    canvas.width = Math.floor(w * dpr);
+    canvas.height = Math.floor(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    // Solo reiniciamos si cambia el ancho (evita saltos al ocultarse la barra del navegador móvil)
+    if (w !== lastW) {
+      lastW = w;
+      resetNodes();
+    }
+    draw();
+  }
+
+  function step() {
+    const delta = window.scrollY - lastScrollY;
+    lastScrollY = window.scrollY;
+    scrollVel += (Math.max(-90, Math.min(90, delta)) - scrollVel) * 0.25;
+
+    for (const th of threads) {
+      for (let i = 0; i < NODES; i++) {
+        const target = restX(th, i, time);
+        if (i === 0 || i === NODES - 1) {
+          th.x[i] += (target - th.x[i]) * 0.2;
+          th.vx[i] = 0;
+          continue;
+        }
+        const u = i / (NODES - 1);
+        let acc = (target - th.x[i]) * 0.028;
+        acc += ((th.x[i - 1] + th.x[i + 1]) * 0.5 - th.x[i]) * 0.26;
+        // El scroll empuja el hilo de lado, como si lo arrastrara el aire (onda que recorre el hilo)
+        acc += scrollVel * th.drag * 0.05 * Math.sin(u * Math.PI) * (1 + 0.6 * Math.sin(u * 9 - time * 3.2));
+        th.vx[i] = (th.vx[i] + acc) * 0.9;
+      }
+      for (let i = 1; i < NODES - 1; i++) th.x[i] += th.vx[i];
+    }
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    for (const th of threads) {
+      ctx.beginPath();
+      ctx.moveTo(th.x[0], nodeY(0));
+      for (let i = 1; i < NODES - 1; i++) {
+        const y = nodeY(i);
+        ctx.quadraticCurveTo(th.x[i], y, (th.x[i] + th.x[i + 1]) * 0.5, (y + nodeY(i + 1)) * 0.5);
+      }
+      ctx.lineTo(th.x[NODES - 1], nodeY(NODES - 1));
+      ctx.strokeStyle = th.stroke;
+      ctx.lineWidth = th.lineWidth;
+      ctx.lineCap = "round";
+      ctx.stroke();
+    }
+  }
+
+  function loop() {
+    if (!flowMQ.matches || document.hidden) {
+      rafId = null;
+      return;
+    }
+    time += 0.016;
+    step();
+    draw();
+    rafId = requestAnimationFrame(loop);
+  }
+
+  function start() {
+    if (!flowMQ.matches) return;
+    resize();
+    if (prefersReducedMotion) return;
+    if (!rafId) loop();
+  }
+
+  window.addEventListener("resize", () => {
+    if (flowMQ.matches) resize();
+  }, { passive: true });
+
+  if (prefersReducedMotion) {
+    window.addEventListener("scroll", () => {
+      if (flowMQ.matches) {
+        resetNodes();
+        draw();
+      }
+    }, { passive: true });
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) start();
+  });
+  flowMQ.addEventListener("change", start);
+  start();
 }
 
 // 2. Tarjetas 3D Tilted Card con reflejo especular (reactbits Tilted Card)
@@ -1086,6 +1229,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initRevealAndCounters();
   initScrollOrchestrator();
   initThreadsCanvas();
+  initFlowThread();
   initTiltedCards();
   initMagneticButtons();
   initVelocityMarquee();

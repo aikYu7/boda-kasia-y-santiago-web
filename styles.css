@@ -1992,3 +1992,55 @@ img {
     transform: none !important;
   }
 }
+
+
+/* ==========================================================================
+   HILO ROJO CONTINUO (móvil/tablet): fluye por detrás de toda la página
+   y se moldea con el scroll. Las tarjetas y fotos quedan por encima.
+   ========================================================================== */
+.flow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  display: none;
+}
+
+@media (max-width: 980px), (pointer: coarse) {
+  .flow-canvas {
+    display: block;
+  }
+
+  main,
+  .site-footer {
+    position: relative;
+    z-index: 1;
+  }
+
+  .threads-canvas {
+    display: none;
+  }
+
+  .hero,
+  .section-alabaster {
+    background: transparent;
+  }
+
+  .section-white {
+    background: rgba(255, 253, 249, 0.42);
+  }
+
+  .section-contact {
+    background: rgba(242, 235, 224, 0.55);
+  }
+
+  .velocity-band {
+    background: rgba(255, 253, 249, 0.5);
+  }
+
+  .site-footer {
+    background: rgba(255, 253, 249, 0.6);
+  }
+}
