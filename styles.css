@@ -2252,4 +2252,18 @@ img {
   .site-footer {
     background: rgba(255, 253, 249, 0.6);
   }
+
+  /* En móvil/tablet quitamos las líneas separadoras del horario para que el hilo rojo fluya entre bloques */
+  #plan .timeline-item {
+    border-bottom: 0;
+    padding: 26px 0;
+  }
+
+  #plan .timeline-item:first-child {
+    padding-top: 6px;
+  }
+
+  #plan .timeline-item:last-child {
+    padding-bottom: 6px;
+  }
 }
