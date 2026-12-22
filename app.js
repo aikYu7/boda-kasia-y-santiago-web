@@ -12,7 +12,7 @@ const TRANSLATIONS = {
     "nav.plan": "Plan del día",
     "nav.location": "Ubicación",
     "nav.dress": "Dress code",
-    "nav.travel": "Alojamiento y Albufera",
+    "nav.moreInfo": "Más info",
     "nav.gifts": "Regalos",
     "nav.rsvp": "Asistencia",
     "nav.menu": "Menú",
@@ -38,7 +38,7 @@ const TRANSLATIONS = {
     "welcome.adultsTitle": "Evento solo para adultos:",
     "welcome.adultsBody": "Queremos que disfrutéis del día al máximo; por logística del espacio, esta celebración es sin niños.",
     "plan.title": "Plan del día",
-    "plan.intro": "Sábado, 26 de junio de 2027 · Horario de 12:00 h a 22:00 h (vuelta en bus a las 22:15 h).",
+    "plan.intro": "Sábado, 26 de junio de 2027 · De 12:00 h a 22:15 h en la Barraca Fang i Pallús.",
     "plan.nowViewing": "Momento destacado",
     "plan.t1200Title": "Llegada",
     "plan.t1200Desc": "Recepción de invitados en la Barraca Fang i Pallús.",
@@ -48,12 +48,16 @@ const TRANSLATIONS = {
     "plan.t1330Desc": "Comida en formato cóctel con degustación de arroces valencianos.",
     "plan.t1500Title": "Tardeo, música y baile",
     "plan.t1500Desc": "Comienza el tardeo con buena música y baile.",
+    "plan.tBoatTime": "Tarde",
+    "plan.tBoatTitle": "Paseo en barca por la Albufera",
+    "plan.tBoatDesc": "Estamos valorando organizar un paseo en barca esa misma tarde (no confirmado, según interés en el RSVP).",
+    "plan.tBoatCta": "Indicar interés en el RSVP →",
     "plan.t1900Title": "¿Has probado la orxata?",
     "plan.t1900Desc": "Parada refrescante con horchata tradicional.",
     "plan.t2100Title": "Resopón",
     "plan.t2100Desc": "Algo para recargar energías antes del cierre.",
-    "plan.t2215Title": "Bus de vuelta",
-    "plan.t2215Desc": "Salida del autobús de regreso hacia Valencia.",
+    "plan.t2215Title": "Fin de fiesta y despedida",
+    "plan.t2215Desc": "Despedimos un día inolvidable y emprendemos el regreso a Valencia.",
     "status.soon": "Próximamente",
     "status.personalHelp": "Estamos aquí",
     "status.tbd": "Por confirmar",
@@ -71,6 +75,9 @@ const TRANSLATIONS = {
     "photos.altGarden": "Jardín de césped bajo pinos y eucaliptos con mesas de madera junto a la Albufera",
     "gettingThere.title": "Cómo llegar",
     "gettingThere.intro": "Tres opciones para llegar cómodamente a la Barraca Fang i Pallús.",
+    "gettingThere.expandHint": "Pulsa en cada opción para ver los detalles.",
+    "gettingThere.open": "Ver detalles",
+    "gettingThere.close": "Ocultar",
     "gettingThere.carTag": "01 · COCHE",
     "gettingThere.carTitle": "En tu propio vehículo",
     "gettingThere.carBody": "Puedes aparcar en el pin del parking situado a escasos metros andando de la Barraca Fang i Pallús - Club Alcatí.",
@@ -92,7 +99,9 @@ const TRANSLATIONS = {
     "dress.tip1": "Tejidos frescos (lino, algodón)",
     "dress.tip2": "Calzado cómodo para césped",
     "dress.tip3": "Sin tacones finos",
-    "travel.title": "Alojamiento y Albufera",
+    "moreInfo.title": "Más información",
+    "moreInfo.giftsTag": "02 · REGALOS",
+    "moreInfo.photosTag": "03 · FOTOS",
     "travel.stayTag": "01 · ESTANCIA",
     "travel.stayTitle": "Alojamiento",
     "travel.stayBody": "Para quienes viajáis desde lejos para acompañarnos, queremos que vuestra estancia en Valencia sea tan especial como el propio día. Escribidnos personalmente y os ayudaremos con mucho cariño a encontrar el rincón ideal, con las mejores ubicaciones y opciones.",
@@ -116,6 +125,7 @@ const TRANSLATIONS = {
     "rsvp.attendingLegend": "¿Vendrás a celebrarlo con nosotros? *",
     "rsvp.attendingYes": "Sí, allí estaré",
     "rsvp.attendingNo": "No podré asistir",
+    "rsvp.adultsNote": "Celebración solo para adultos (sin niños).",
     "rsvp.companionLegend": "¿Vienes con acompañante?",
     "rsvp.companionNameLabel": "Nombre del acompañante *",
     "rsvp.companionPlaceholder": "Nombre y apellidos",
@@ -144,7 +154,7 @@ const TRANSLATIONS = {
     "nav.plan": "Pla del dia",
     "nav.location": "Ubicació",
     "nav.dress": "Dress code",
-    "nav.travel": "Allotjament i Albufera",
+    "nav.moreInfo": "Més info",
     "nav.gifts": "Regals",
     "nav.rsvp": "Assistència",
     "nav.menu": "Menú",
@@ -170,7 +180,7 @@ const TRANSLATIONS = {
     "welcome.adultsTitle": "Esdeveniment només per a adults:",
     "welcome.adultsBody": "Volem que gaudiu del dia al màxim; per logística de l'espai, esta celebració és sense xiquets.",
     "plan.title": "Pla del dia",
-    "plan.intro": "Dissabte, 26 de juny de 2027 · Horari de 12:00 h a 22:00 h (tornada en bus a les 22:15 h).",
+    "plan.intro": "Dissabte, 26 de juny de 2027 · De 12:00 h a 22:15 h a la Barraca Fang i Pallús.",
     "plan.nowViewing": "Moment destacat",
     "plan.t1200Title": "Arribada",
     "plan.t1200Desc": "Recepció de convidats a la Barraca Fang i Pallús.",
@@ -180,12 +190,16 @@ const TRANSLATIONS = {
     "plan.t1330Desc": "Dinar en format còctel amb degustació d'arrossos valencians.",
     "plan.t1500Title": "Tardeo, música i ball",
     "plan.t1500Desc": "Comença el tardeo amb bona música i ball.",
+    "plan.tBoatTime": "Vesprada",
+    "plan.tBoatTitle": "Passeig en barca per l'Albufera",
+    "plan.tBoatDesc": "Estem valorant organitzar un passeig en barca eixa mateixa vesprada (no confirmat, segons interés en el RSVP).",
+    "plan.tBoatCta": "Indicar interés en el RSVP →",
     "plan.t1900Title": "Has provat l'orxata?",
     "plan.t1900Desc": "Parada refrescant amb orxata tradicional.",
     "plan.t2100Title": "Ressopó",
     "plan.t2100Desc": "Alguna cosa per a recarregar energies abans d'acabar.",
-    "plan.t2215Title": "Bus de tornada",
-    "plan.t2215Desc": "Eixida de l'autobús de tornada cap a València.",
+    "plan.t2215Title": "Fi de festa i comiat",
+    "plan.t2215Desc": "Acomiadem un dia inoblidable i emprenem la tornada cap a València.",
     "status.soon": "Pròximament",
     "status.personalHelp": "Estem ací",
     "status.tbd": "Per confirmar",
@@ -203,6 +217,9 @@ const TRANSLATIONS = {
     "photos.altGarden": "Jardí de gespa baix pins i eucaliptus amb taules de fusta vora l'Albufera",
     "gettingThere.title": "Com arribar",
     "gettingThere.intro": "Tres opcions per a arribar còmodament a la Barraca Fang i Pallús.",
+    "gettingThere.expandHint": "Polsa en cada opció per a vore els detalls.",
+    "gettingThere.open": "Vore detalls",
+    "gettingThere.close": "Ocultar",
     "gettingThere.carTag": "01 · COTXE",
     "gettingThere.carTitle": "Amb el teu vehicle",
     "gettingThere.carBody": "Pots aparcar al pin del pàrquing situat a pocs metres caminant de la Barraca Fang i Pallús - Club Alcatí.",
@@ -224,7 +241,9 @@ const TRANSLATIONS = {
     "dress.tip1": "Teixits frescos (lli, cotó)",
     "dress.tip2": "Calçat còmode per a gespa",
     "dress.tip3": "Sense talons fins",
-    "travel.title": "Allotjament i Albufera",
+    "moreInfo.title": "Més informació",
+    "moreInfo.giftsTag": "02 · REGALS",
+    "moreInfo.photosTag": "03 · FOTOS",
     "travel.stayTag": "01 · ESTADA",
     "travel.stayTitle": "Allotjament",
     "travel.stayBody": "Per als qui viatgeu des de lluny per a acompanyar-nos, volem que la vostra estada a València siga tan especial com el mateix dia. Escriviu-nos personalment i us ajudarem amb molt d’afecte a trobar el racó ideal, amb les millors ubicacions i opcions.",
@@ -248,6 +267,7 @@ const TRANSLATIONS = {
     "rsvp.attendingLegend": "Vindràs a celebrar-ho amb nosaltres? *",
     "rsvp.attendingYes": "Sí, allí estaré",
     "rsvp.attendingNo": "No podré assistir",
+    "rsvp.adultsNote": "Celebració només per a adults (sense xiquets).",
     "rsvp.companionLegend": "Vens amb acompanyant?",
     "rsvp.companionNameLabel": "Nom de l'acompanyant *",
     "rsvp.companionPlaceholder": "Nom i cognoms",
@@ -276,7 +296,7 @@ const TRANSLATIONS = {
     "nav.plan": "Plan dnia",
     "nav.location": "Miejsce",
     "nav.dress": "Dress code",
-    "nav.travel": "Nocleg i Albufera",
+    "nav.moreInfo": "Więcej",
     "nav.gifts": "Prezenty",
     "nav.rsvp": "Potwierdzenie",
     "nav.menu": "Menu",
@@ -302,7 +322,7 @@ const TRANSLATIONS = {
     "welcome.adultsTitle": "Wydarzenie tylko dla dorosłych:",
     "welcome.adultsBody": "Chcemy, abyście w pełni cieszyli się tym dniem; ze względów organizacyjnych przyjęcie odbywa się bez dzieci.",
     "plan.title": "Plan dnia",
-    "plan.intro": "Sobota, 26 czerwca 2027 · Godziny 12:00 – 22:00 (powrót autobusem o 22:15).",
+    "plan.intro": "Sobota, 26 czerwca 2027 · Od 12:00 do 22:15 w Barraca Fang i Pallús.",
     "plan.nowViewing": "Aktualny punkt",
     "plan.t1200Title": "Przyjazd",
     "plan.t1200Desc": "Powitanie gości w Barraca Fang i Pallús.",
@@ -312,12 +332,16 @@ const TRANSLATIONS = {
     "plan.t1330Desc": "Poczęstunek w formie koktajlu z degustacją walenckich dań z ryżu.",
     "plan.t1500Title": "Tardeo, muzyka i tańce",
     "plan.t1500Desc": "Rozpoczynamy popołudniową imprezę z dobrą muzyką i tańcami.",
+    "plan.tBoatTime": "Popołudnie",
+    "plan.tBoatTitle": "Rejs łódką po Albuferze",
+    "plan.tBoatDesc": "Rozważamy zorganizowanie rejsu łódką tego samego popołudnia (niepotwierdzone, w zależności od odpowiedzi w RSVP).",
+    "plan.tBoatCta": "Zaznacz zainteresowanie w RSVP →",
     "plan.t1900Title": "Czy próbowałeś orxaty?",
     "plan.t1900Desc": "Orzeźwiająca przerwa z tradycyjną walencką horchatą.",
     "plan.t2100Title": "Późna przekąska (Resopón)",
     "plan.t2100Desc": "Coś na ząb na uzupełnienie sił przed zakończeniem.",
-    "plan.t2215Title": "Autobus powrotny",
-    "plan.t2215Desc": "Odjazd autobusu powrotnego do Walencji.",
+    "plan.t2215Title": "Zakończenie i pożegnanie",
+    "plan.t2215Desc": "Żegnamy niezapomniany dzień i wracamy do Walencji.",
     "status.soon": "Wkrótce",
     "status.personalHelp": "Jesteśmy dla Was",
     "status.tbd": "Do potwierdzenia",
@@ -335,6 +359,9 @@ const TRANSLATIONS = {
     "photos.altGarden": "Ogród z trawnikiem pod sosnami i eukaliptusami ze stolikami drewnianymi nad Albuferą",
     "gettingThere.title": "Jak dojechać",
     "gettingThere.intro": "Trzy wygodne sposoby dotarcia do Barraca Fang i Pallús.",
+    "gettingThere.expandHint": "Kliknij wybraną opcję, aby rozwinąć szczegóły.",
+    "gettingThere.open": "Szczegóły",
+    "gettingThere.close": "Zwiń",
     "gettingThere.carTag": "01 · SAMOCHÓD",
     "gettingThere.carTitle": "Własnym samochodem",
     "gettingThere.carBody": "Możecie zaparkować w wyznaczonym punkcie parkingu, zaledwie kilka metrów pieszo od Barraca Fang i Pallús - Club Alcatí.",
@@ -356,7 +383,9 @@ const TRANSLATIONS = {
     "dress.tip1": "Przewiewne tkaniny (len, bawełna)",
     "dress.tip2": "Wygodne buty na trawę",
     "dress.tip3": "Bez cienkich szpilek",
-    "travel.title": "Nocleg i Albufera",
+    "moreInfo.title": "Więcej informacji",
+    "moreInfo.giftsTag": "02 · PREZENTY",
+    "moreInfo.photosTag": "03 · ZDJĘCIA",
     "travel.stayTag": "01 · POBYT",
     "travel.stayTitle": "Nocleg",
     "travel.stayBody": "Dla wszystkich, którzy podróżujecie z daleka, by świętować z nami, chcemy, aby Wasz pobyt w Walencji był równie wyjątkowy jak sam ten dzień. Napiszcie do nas osobiście — z radością pomożemy Wam znaleźć idealne miejsce, w najlepszej lokalizacji i dobrej cenie.",
@@ -380,6 +409,7 @@ const TRANSLATIONS = {
     "rsvp.attendingLegend": "Czy świętujesz z nami? *",
     "rsvp.attendingYes": "Tak, będę",
     "rsvp.attendingNo": "Nie mogę przyjechać",
+    "rsvp.adultsNote": "Wydarzenie tylko dla dorosłych (bez dzieci).",
     "rsvp.companionLegend": "Czy przyjdziesz z osobą towarzyszącą?",
     "rsvp.companionNameLabel": "Imię i nazwisko osoby towarzyszącej *",
     "rsvp.companionPlaceholder": "Imię i nazwisko",
@@ -404,6 +434,7 @@ const TRANSLATIONS = {
 
 let currentLang = "es";
 let activeTimelineKey = "plan.t1200Title";
+let activeTimelineTimeKey = null;
 let updateScrollRevealWords = () => {};
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -491,6 +522,19 @@ function applyLanguage(lang, persist = true) {
   if (activeTitleEl && dict[activeTimelineKey]) {
     activeTitleEl.textContent = dict[activeTimelineKey];
   }
+
+  const activeTimeEl = document.getElementById("active-moment-time");
+  if (activeTimeEl && activeTimelineTimeKey && dict[activeTimelineTimeKey]) {
+    activeTimeEl.textContent = dict[activeTimelineTimeKey];
+  }
+
+  document.querySelectorAll("[data-accordion-item]").forEach((card) => {
+    const label = card.querySelector("[data-accordion-label]");
+    if (label) {
+      const isOpen = card.classList.contains("is-open");
+      label.textContent = isOpen ? dict["gettingThere.close"] : dict["gettingThere.open"];
+    }
+  });
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     const isActive = btn.dataset.lang === currentLang;
@@ -1089,11 +1133,16 @@ function initScrollOrchestrator() {
         const currentItem = timelineItems[currentIdx];
         if (currentItem) {
           const timeVal = currentItem.dataset.time;
+          const timeKey = currentItem.dataset.timeKey || null;
           const titleKey = currentItem.dataset.titleKey;
-          if (activeTimeEl && timeVal) activeTimeEl.textContent = timeVal;
+          const dict = TRANSLATIONS[currentLang];
+          activeTimelineTimeKey = timeKey;
+          if (activeTimeEl) {
+            if (timeKey && dict && dict[timeKey]) activeTimeEl.textContent = dict[timeKey];
+            else if (timeVal) activeTimeEl.textContent = timeVal;
+          }
           if (titleKey) {
             activeTimelineKey = titleKey;
-            const dict = TRANSLATIONS[currentLang];
             if (activeTitleEl && dict && dict[titleKey]) {
               activeTitleEl.textContent = dict[titleKey];
             }
@@ -1220,6 +1269,27 @@ function initCountdown() {
   setInterval(update, 1000);
 }
 
+// 8b. Acordeón animado en Cómo llegar
+function initAccordions() {
+  document.querySelectorAll("[data-accordion-item]").forEach((card) => {
+    const trigger = card.querySelector(".accordion-trigger");
+    const panel = card.querySelector(".accordion-panel");
+    const label = card.querySelector("[data-accordion-label]");
+    if (!trigger || !panel) return;
+
+    trigger.addEventListener("click", () => {
+      const willOpen = !card.classList.contains("is-open");
+      card.classList.toggle("is-open", willOpen);
+      trigger.setAttribute("aria-expanded", String(willOpen));
+      panel.hidden = !willOpen;
+      if (label) {
+        const dict = TRANSLATIONS[currentLang];
+        label.textContent = willOpen ? dict["gettingThere.close"] : dict["gettingThere.open"];
+      }
+    });
+  });
+}
+
 /* ==========================================================================
    INICIALIZACIÓN PRINCIPAL Y FORMULARIO RSVP (GOOGLE SHEETS INTACTO)
    ========================================================================== */
@@ -1235,6 +1305,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Inicializar capa visual, interacciones y scroll
   initNavigation();
   initCountdown();
+  initAccordions();
   initRevealAndCounters();
   initScrollOrchestrator();
   initThreadsCanvas();

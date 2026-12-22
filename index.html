@@ -36,7 +36,7 @@
           <li><a href="#plan" class="nav-link" data-section="plan" data-i18n="nav.plan">Plan del día</a></li>
           <li><a href="#ubicacion" class="nav-link" data-section="ubicacion" data-i18n="nav.location">Ubicación</a></li>
           <li><a href="#dress-code" class="nav-link" data-section="dress-code" data-i18n="nav.dress">Dress code</a></li>
-          <li><a href="#viaje" class="nav-link" data-section="viaje" data-i18n="nav.travel">Alojamiento y Albufera</a></li>
+          <li><a href="#mas-info" class="nav-link" data-section="mas-info" data-i18n="nav.moreInfo">Más info</a></li>
         </ul>
       </nav>
 
@@ -78,10 +78,8 @@
           <li><a href="#ubicacion" class="mobile-nav-link"><span class="idx">03</span><span data-i18n="nav.location">Ubicación</span></a></li>
           <li><a href="#como-llegar" class="mobile-nav-link"><span class="idx">04</span><span data-i18n="gettingThere.title">Cómo llegar</span></a></li>
           <li><a href="#dress-code" class="mobile-nav-link"><span class="idx">05</span><span data-i18n="nav.dress">Dress code</span></a></li>
-          <li><a href="#viaje" class="mobile-nav-link"><span class="idx">06</span><span data-i18n="nav.travel">Alojamiento y Albufera</span></a></li>
-          <li><a href="#regalos" class="mobile-nav-link"><span class="idx">07</span><span data-i18n="nav.gifts">Regalos</span></a></li>
-          <li><a href="#fotos" class="mobile-nav-link"><span class="idx">08</span><span data-i18n="photos.title">Fotos del día</span></a></li>
-          <li><a href="#rsvp" class="mobile-nav-link mobile-nav-link-accent"><span class="idx">09</span><span data-i18n="nav.rsvp">Asistencia</span></a></li>
+          <li><a href="#mas-info" class="mobile-nav-link"><span class="idx">06</span><span data-i18n="moreInfo.title">Más información</span></a></li>
+          <li><a href="#rsvp" class="mobile-nav-link mobile-nav-link-accent"><span class="idx">07</span><span data-i18n="nav.rsvp">Asistencia</span></a></li>
         </ul>
       </nav>
       <div class="mobile-drawer-footer">
@@ -177,11 +175,6 @@
                     <span class="countdown-label" data-i18n="countdown.secs">seg</span>
                   </div>
                 </div>
-
-                <div class="hero-card-note">
-                  <span class="note-dot" aria-hidden="true"></span>
-                  <span data-i18n="hero.cardNote">Celebración solo para adultos · Smart-casual sobre césped</span>
-                </div>
               </div>
             </div>
           </aside>
@@ -253,7 +246,7 @@
           <span class="chapter-num">02</span>
           <h2 class="section-heading" data-i18n="plan.title">Plan del día</h2>
           <p class="section-intro" data-i18n="plan.intro">
-            Sábado, 26 de junio de 2027 · Horario de 12:00 h a 22:00 h (vuelta en bus a las 22:15 h).
+            Sábado, 26 de junio de 2027 · De 12:00 h a 22:15 h en la Barraca Fang i Pallús.
           </p>
 
           <div class="active-moment-box" aria-live="polite">
@@ -302,6 +295,18 @@
                 <p data-i18n="plan.t1500Desc">Comienza el tardeo con buena música y baile.</p>
               </div>
             </li>
+            <li class="timeline-item timeline-item-optional" data-time-key="plan.tBoatTime" data-title-key="plan.tBoatTitle">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <span class="time" data-i18n="plan.tBoatTime">Tarde</span>
+              <div class="event-detail">
+                <div class="timeline-heading-row">
+                  <h3 data-i18n="plan.tBoatTitle">Paseo en barca por la Albufera</h3>
+                  <span class="status-tag" data-i18n="status.rsvpCheck">Consulta en RSVP</span>
+                </div>
+                <p data-i18n="plan.tBoatDesc">Estamos valorando organizar un paseo en barca esa misma tarde (no confirmado, según interés en el RSVP).</p>
+                <a href="#rsvp" class="timeline-inline-link" data-i18n="plan.tBoatCta">Indicar interés en el RSVP &rarr;</a>
+              </div>
+            </li>
             <li class="timeline-item" data-time="19:00 h" data-title-key="plan.t1900Title">
               <span class="timeline-dot" aria-hidden="true"></span>
               <span class="time">19:00 h</span>
@@ -322,8 +327,8 @@
               <span class="timeline-dot" aria-hidden="true"></span>
               <span class="time">22:15 h</span>
               <div class="event-detail">
-                <h3 data-i18n="plan.t2215Title">Bus de vuelta</h3>
-                <p data-i18n="plan.t2215Desc">Salida del autobús de regreso hacia Valencia.</p>
+                <h3 data-i18n="plan.t2215Title">Fin de fiesta y despedida</h3>
+                <p data-i18n="plan.t2215Desc">Despedimos un día inolvidable y emprendemos el regreso a Valencia.</p>
               </div>
             </li>
           </ol>
@@ -333,14 +338,12 @@
 
     <!-- 3. UBICACIÓN -->
     <section id="ubicacion" class="section section-white">
-      <div class="container">
-        <div class="location-header-row reveal-up">
-          <div>
-            <span class="chapter-num">03</span>
-            <h2 class="section-heading" data-i18n="location.title">Ubicación</h2>
-            <p class="venue-name-display">Barraca Fang i Pallús - Club Alcatí</p>
-            <p class="venue-address" data-i18n="location.address">Carretera del Palmar, 11 · Poblados del Sur · 46012 València</p>
-          </div>
+      <div class="container editorial-split">
+        <div class="section-label-col reveal-up">
+          <span class="chapter-num">03</span>
+          <h2 class="section-heading" data-i18n="location.title">Ubicación</h2>
+          <p class="venue-name-display">Barraca Fang i Pallús - Club Alcatí</p>
+          <p class="venue-address" data-i18n="location.address">Carretera del Palmar, 11 · Poblados del Sur · 46012 València</p>
           <div class="location-cta-wrap">
             <a href="https://maps.app.goo.gl/sRr7238iVM1TorMk7" target="_blank" rel="noopener noreferrer" class="btn-curtain magnet-target">
               <span class="btn-text" data-i18n="location.btnVenue">Abrir en Google Maps</span>
@@ -349,104 +352,117 @@
           </div>
         </div>
 
-        <div class="location-media-grid">
-          <figure class="venue-photo-frame reveal-up">
-            <img
-              src="images/barraca.jpg"
-              alt="Barraca Fang i Pallús rodeada de césped, palmeras y agua en El Palmar"
-              data-i18n-alt="photos.altBarraca"
-              class="venue-photo"
-              width="2000"
-              height="1333"
-              loading="lazy"
-              decoding="async">
-            <figcaption class="venue-photo-caption" data-i18n="location.photoCaption">Barraca Fang i Pallús · El Palmar</figcaption>
-          </figure>
-
-          <div class="map-frame map-frame-live map-frame-matched">
-            <iframe
-              class="map-embed map-embed-tall"
-              title="Ubicación de Barraca Fang i Pallús - Club Alcatí"
-              data-i18n-title="location.iframeTitle"
-              src="https://maps.google.com/maps?q=39.3145921,-0.3179373&amp;z=16&amp;output=embed"
-              width="100%"
-              height="100%"
-              loading="eager"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
-          </div>
-        </div>
+        <figure class="venue-photo-frame venue-photo-solo reveal-up">
+          <img
+            src="images/barraca.jpg"
+            alt="Barraca Fang i Pallús rodeada de césped, palmeras y agua en El Palmar"
+            data-i18n-alt="photos.altBarraca"
+            class="venue-photo"
+            width="2000"
+            height="1333"
+            loading="lazy"
+            decoding="async">
+          <figcaption class="venue-photo-caption" data-i18n="location.photoCaption">Barraca Fang i Pallús · El Palmar</figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- 4. CÓMO LLEGAR (3 OPCIONES EN TARJETAS INDEPENDIENTES) -->
+    <!-- 4. CÓMO LLEGAR (3 OPCIONES COMPACTAS Y EXPANDIBLES) -->
     <section id="como-llegar" class="section section-alabaster">
-      <div class="container">
-        <div class="section-header-row reveal-up">
-          <div>
-            <span class="chapter-num">04</span>
-            <h2 class="section-heading" data-i18n="gettingThere.title">Cómo llegar</h2>
-            <p class="section-intro" data-i18n="gettingThere.intro">Tres opciones para llegar cómodamente a la Barraca Fang i Pallús.</p>
-          </div>
+      <div class="container editorial-split getting-there-split">
+        <div class="section-label-col reveal-up">
+          <span class="chapter-num">04</span>
+          <h2 class="section-heading" data-i18n="gettingThere.title">Cómo llegar</h2>
+          <p class="section-intro" data-i18n="gettingThere.intro">Tres opciones para llegar cómodamente a la Barraca Fang i Pallús.</p>
+          <p class="expand-hint" data-i18n="gettingThere.expandHint">Pulsa en cada opción para ver los detalles.</p>
         </div>
 
-        <div class="three-col-editorial">
-          <!-- Tarjeta 1: Vehículo propio + Parking -->
-          <article class="editorial-card mode-card reveal-up">
-            <div>
-              <div class="card-eyebrow">
-                <span class="mono-tag" data-i18n="gettingThere.carTag">01 · COCHE</span>
-                <span class="status-tag status-tag-confirmed" data-i18n="status.confirmed">Confirmado</span>
+        <div class="accordion-list reveal-up">
+          <!-- Opción 1: Vehículo propio + Parking -->
+          <article class="accordion-card" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-coche">
+              <span class="accordion-head-main">
+                <span class="accordion-meta">
+                  <span class="mono-tag" data-i18n="gettingThere.carTag">01 · COCHE</span>
+                  <span class="status-tag status-tag-confirmed" data-i18n="status.confirmed">Confirmado</span>
+                </span>
+                <span class="accordion-title" data-i18n="gettingThere.carTitle">En tu propio vehículo</span>
+              </span>
+              <span class="accordion-cue">
+                <span class="accordion-cue-text" data-accordion-label data-i18n="gettingThere.open">Ver detalles</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-coche" hidden>
+              <div class="accordion-panel-inner">
+                <p data-i18n="gettingThere.carBody">
+                  Puedes aparcar en el pin del parking situado a escasos metros andando de la Barraca Fang i Pallús - Club Alcatí.
+                </p>
+                <p class="small-note" data-i18n="gettingThere.carCoords">Coordenadas del parking: 39.314592, -0.317937</p>
+                <div class="accordion-actions">
+                  <a href="https://maps.app.goo.gl/1GZ1zCu7ZxoaZ1V17" target="_blank" rel="noopener noreferrer" class="map-link-btn map-link-primary" data-i18n="gettingThere.btnParking">
+                    Abrir Parking en Maps &rarr;
+                  </a>
+                  <a href="https://www.google.com/maps/dir/?api=1&amp;origin=39.3145921,-0.3179373&amp;destination=Barraca+Fang+i+Pall%C3%BAs+-+Club+Alcat%C3%AD,+Carretera+Palmar,+11,+46012+Val%C3%A8ncia&amp;travelmode=walking" target="_blank" rel="noopener noreferrer" class="map-link-btn" data-i18n="gettingThere.btnWalk">
+                    Ruta a pie hasta la barraca &rarr;
+                  </a>
+                </div>
               </div>
-              <h3 data-i18n="gettingThere.carTitle">En tu propio vehículo</h3>
-              <p data-i18n="gettingThere.carBody">
-                Puedes aparcar en el pin del parking situado a escasos metros andando de la Barraca Fang i Pallús - Club Alcatí.
-              </p>
-              <p class="small-note" data-i18n="gettingThere.carCoords">Coordenadas del parking: 39.314592, -0.317937</p>
-            </div>
-            <div class="card-actions-stack">
-              <a href="https://maps.app.goo.gl/1GZ1zCu7ZxoaZ1V17" target="_blank" rel="noopener noreferrer" class="map-link-btn map-link-primary" data-i18n="gettingThere.btnParking">
-                Abrir Parking en Maps &rarr;
-              </a>
-              <a href="https://www.google.com/maps/dir/?api=1&amp;origin=39.3145921,-0.3179373&amp;destination=Barraca+Fang+i+Pall%C3%BAs+-+Club+Alcat%C3%AD,+Carretera+Palmar,+11,+46012+Val%C3%A8ncia&amp;travelmode=walking" target="_blank" rel="noopener noreferrer" class="map-link-btn" data-i18n="gettingThere.btnWalk">
-                Ruta a pie hasta la barraca &rarr;
-              </a>
             </div>
           </article>
 
-          <!-- Tarjeta 2: Autobús público EMT línea 24 -->
-          <article class="editorial-card mode-card reveal-up">
-            <div>
-              <div class="card-eyebrow">
-                <span class="mono-tag">02 · EMT</span>
-                <span class="status-tag status-tag-confirmed" data-i18n="status.line24">Línea 24</span>
+          <!-- Opción 2: Autobús público EMT línea 24 -->
+          <article class="accordion-card" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-emt">
+              <span class="accordion-head-main">
+                <span class="accordion-meta">
+                  <span class="mono-tag">02 · EMT</span>
+                  <span class="status-tag status-tag-confirmed" data-i18n="status.line24">Línea 24</span>
+                </span>
+                <span class="accordion-title" data-i18n="gettingThere.emtTitle">Autobús público EMT</span>
+              </span>
+              <span class="accordion-cue">
+                <span class="accordion-cue-text" data-accordion-label data-i18n="gettingThere.open">Ver detalles</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-emt" hidden>
+              <div class="accordion-panel-inner">
+                <p data-i18n="gettingThere.emtBody">
+                  La línea 24 de la EMT de Valencia llega hasta El Palmar y os deja a unos 400 metros andando de la barraca.
+                </p>
+                <p class="small-note" data-i18n="gettingThere.emtNote">Y para el regreso, no os preocupéis por el reloj: al final de la noche buscaremos huecos en coches o compartiremos taxis para volver juntos a Valencia sin prisas.</p>
               </div>
-              <h3 data-i18n="gettingThere.emtTitle">Autobús público EMT</h3>
-              <p data-i18n="gettingThere.emtBody">
-                La línea 24 de la EMT de Valencia llega hasta El Palmar y os deja a unos 400 metros andando de la barraca.
-              </p>
             </div>
-            <p class="small-note" data-i18n="gettingThere.emtNote">Y para el regreso, no os preocupéis por el reloj: al final de la noche buscaremos huecos en coches o compartiremos taxis para volver juntos a Valencia sin prisas.</p>
           </article>
 
-          <!-- Tarjeta 3: Autobús organizado -->
-          <article class="editorial-card mode-card reveal-up">
-            <div>
-              <div class="card-eyebrow">
-                <span class="mono-tag">03 · BUS</span>
-                <span class="status-tag" data-i18n="status.rsvpCheck">Consulta en RSVP</span>
+          <!-- Opción 3: Autobús organizado -->
+          <article class="accordion-card" data-accordion-item>
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-bus">
+              <span class="accordion-head-main">
+                <span class="accordion-meta">
+                  <span class="mono-tag">03 · BUS</span>
+                  <span class="status-tag" data-i18n="status.rsvpCheck">Consulta en RSVP</span>
+                </span>
+                <span class="accordion-title" data-i18n="gettingThere.busTitle">Autobús organizado</span>
+              </span>
+              <span class="accordion-cue">
+                <span class="accordion-cue-text" data-accordion-label data-i18n="gettingThere.open">Ver detalles</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-bus" hidden>
+              <div class="accordion-panel-inner">
+                <p data-i18n="gettingThere.busBody">
+                  Estamos valorando organizar autobús ida y vuelta desde Valencia (regreso a las 22:15 h). Indícanos en el formulario si lo utilizarías.
+                </p>
+                <p class="small-note" data-i18n="gettingThere.busNote">Punto de recogida y hora de salida: por confirmar.</p>
+                <div class="accordion-actions">
+                  <a href="#rsvp" class="map-link-btn" data-i18n="gettingThere.btnRsvp">
+                    Indicar en el RSVP &rarr;
+                  </a>
+                </div>
               </div>
-              <h3 data-i18n="gettingThere.busTitle">Autobús organizado</h3>
-              <p data-i18n="gettingThere.busBody">
-                Estamos valorando organizar autobús ida y vuelta desde Valencia (regreso a las 22:15 h). Indícanos en el formulario si lo utilizarías.
-              </p>
-              <p class="small-note" data-i18n="gettingThere.busNote">Punto de recogida y hora de salida: por confirmar.</p>
-            </div>
-            <div class="card-actions-stack">
-              <a href="#rsvp" class="map-link-btn" data-i18n="gettingThere.btnRsvp">
-                Indicar en el RSVP &rarr;
-              </a>
             </div>
           </article>
         </div>
@@ -481,17 +497,17 @@
       </div>
     </section>
 
-    <!-- 6. ALOJAMIENTO Y ALBUFERA -->
-    <section id="viaje" class="section section-alabaster">
+    <!-- 6. MÁS INFORMACIÓN (ALOJAMIENTO, REGALOS Y FOTOS) -->
+    <section id="mas-info" class="section section-alabaster">
       <div class="container">
         <div class="section-header-row reveal-up">
           <div>
             <span class="chapter-num">06</span>
-            <h2 class="section-heading" data-i18n="travel.title">Alojamiento y Albufera</h2>
+            <h2 class="section-heading" data-i18n="moreInfo.title">Más información</h2>
           </div>
         </div>
 
-        <div class="two-col-editorial">
+        <div class="three-col-editorial">
           <article class="editorial-card mode-card reveal-up">
             <div>
               <div class="card-eyebrow">
@@ -509,54 +525,36 @@
           <article class="editorial-card mode-card reveal-up">
             <div>
               <div class="card-eyebrow">
-                <span class="mono-tag">02 · ALBUFERA</span>
-                <span class="status-tag" data-i18n="status.rsvpCheck">Consulta en RSVP</span>
+                <span class="mono-tag" data-i18n="moreInfo.giftsTag">02 · REGALOS</span>
               </div>
-              <h3 data-i18n="travel.boatTitle">Paseo en barca por la Albufera</h3>
-              <p data-i18n="travel.boatBody">
-                Estamos valorando organizar un paseo en barca por la Albufera ese mismo día por la tarde. De momento es una consulta: cuéntanos en el formulario si te apuntarías.
+              <h3 data-i18n="gifts.title">Regalos</h3>
+              <p data-i18n="gifts.body">
+                Vuestra presencia es el mejor regalo. Lo único que queremos es celebrar nuestra boda y estos 20 años juntos con vosotros.
               </p>
-              <p class="small-note" data-i18n="travel.boatNote">Horario exacto: por confirmar según interés.</p>
-            </div>
-            <div class="card-actions-stack">
-              <a href="#rsvp" class="map-link-btn" data-i18n="gettingThere.btnRsvp">
-                Indicar en el RSVP &rarr;
-              </a>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
 
-    <!-- 7. REGALOS Y FOTOS -->
-    <section id="regalos" class="section section-white">
-      <div class="container">
-        <div class="two-col-editorial">
-          <article class="editorial-card reveal-up">
-            <span class="chapter-num">07</span>
-            <h2 class="card-heading" data-i18n="gifts.title">Regalos</h2>
-            <p data-i18n="gifts.body">
-              Vuestra presencia es el mejor regalo. Lo único que queremos es celebrar nuestra boda y estos 20 años juntos con vosotros.
-            </p>
-          </article>
-
-          <article class="editorial-card reveal-up" id="fotos">
-            <span class="chapter-num">08</span>
-            <h2 class="card-heading" data-i18n="photos.title">Fotos del día</h2>
-            <p data-i18n="photos.body">
-              Crearemos un álbum compartido en Google Fotos para que todos podamos subir y guardar los recuerdos del día.
-            </p>
+          <article class="editorial-card mode-card reveal-up" id="fotos">
+            <div>
+              <div class="card-eyebrow">
+                <span class="mono-tag" data-i18n="moreInfo.photosTag">03 · FOTOS</span>
+              </div>
+              <h3 data-i18n="photos.title">Fotos del día</h3>
+              <p data-i18n="photos.body">
+                Crearemos un álbum compartido en Google Fotos para que todos podamos subir y guardar los recuerdos del día.
+              </p>
+            </div>
             <p class="small-note" data-i18n="photos.note">Enlace y código QR al álbum: lo compartiremos antes del evento.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 8. FORMULARIO DE ASISTENCIA (RSVP) -->
-    <section id="rsvp" class="section section-alabaster">
+    <!-- 7. FORMULARIO DE ASISTENCIA (RSVP) -->
+    <section id="rsvp" class="section section-white">
       <div class="container rsvp-layout">
         <div class="rsvp-intro-col reveal-up">
-          <span class="chapter-num">09</span>
+          <span class="chapter-num">07</span>
           <h2 class="section-heading" data-i18n="rsvp.title">Confirmar asistencia</h2>
           <p class="section-intro" data-i18n="rsvp.intro">
             Por favor, rellena este formulario para ayudarnos con la organización.
@@ -597,6 +595,11 @@
 
           <!-- Campos que solo aplican si asiste -->
           <div id="attending-details" class="conditional-block hidden">
+            <div class="rsvp-adults-note" role="note">
+              <span class="note-dot" aria-hidden="true"></span>
+              <span data-i18n="rsvp.adultsNote">Celebración solo para adultos (sin niños).</span>
+            </div>
+
             <fieldset class="form-group">
               <legend class="field-label" data-i18n="rsvp.companionLegend">¿Vienes con acompañante?</legend>
               <div class="choice-grid choice-grid-compact">

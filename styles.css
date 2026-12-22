@@ -510,7 +510,7 @@ img {
   font-family: var(--font-display);
   font-size: clamp(3.5rem, 7.8vw, 6.6rem);
   font-weight: 400;
-  line-height: 0.92;
+  line-height: 0.98;
   letter-spacing: -0.025em;
   color: var(--ink);
 }
@@ -518,7 +518,12 @@ img {
 .title-line {
   display: block;
   overflow: hidden;
-  padding-bottom: 0.06em;
+  padding-bottom: 0.2em;
+  margin-bottom: -0.14em;
+}
+
+.title-line:last-child {
+  margin-bottom: 0;
 }
 
 .title-line-inner {
@@ -769,7 +774,7 @@ img {
   background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(8px);
   border: 1px solid var(--border);
-  padding: 28px;
+  padding: 22px 26px;
 }
 
 .hero-card:hover {
@@ -782,7 +787,7 @@ img {
   z-index: 2;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 16px;
 }
 
 .hero-card-top {
@@ -834,8 +839,7 @@ img {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 14px 0;
+  padding: 14px 0 2px;
   gap: 6px;
 }
 
@@ -872,21 +876,24 @@ img {
   margin-top: 4px;
 }
 
-.hero-card-note {
+.rsvp-adults-note {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 10px;
-  font-size: 0.82rem;
-  line-height: 1.45;
-  color: var(--ink-soft);
+  padding: 11px 14px;
+  margin-bottom: 20px;
+  background: var(--bg-stone);
+  border: 1px solid var(--border);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink);
 }
 
 .note-dot {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: var(--accent);
-  margin-top: 6px;
   flex-shrink: 0;
 }
 
@@ -1201,6 +1208,37 @@ img {
   max-width: 52ch;
 }
 
+.timeline-heading-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.timeline-item-optional .time {
+  font-style: italic;
+}
+
+.timeline-inline-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--accent);
+  border-bottom: 1px solid rgba(160, 58, 43, 0.4);
+  padding-bottom: 2px;
+  transition: border-color var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+
+.timeline-inline-link:hover {
+  color: var(--accent-deep);
+  border-bottom-color: var(--accent-deep);
+}
+
 /* ==========================================================================
    4, 5, 6, 7. TARJETAS EDITORIALES (Hairline 1px + hover -4px scrolltide)
    ========================================================================== */
@@ -1289,69 +1327,21 @@ img {
   font-variant-numeric: tabular-nums;
 }
 
-/* Mapa embebido de Google Maps y acciones */
-.map-frame {
-  margin: 14px 0 4px;
-  padding: 18px;
-  background: var(--bg-white);
-  border: 1px solid var(--border);
-}
-
-.map-frame-live {
-  position: relative;
-  width: 100%;
-  height: 360px;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  border: 1px solid var(--border-strong);
-  background: var(--bg-stone);
-}
-
-.map-embed {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-width: 100%;
-  border: 0;
-  filter: sepia(8%) saturate(88%) contrast(0.99);
-}
-
-.map-embed-tall {
-  height: 100%;
-}
-
-.location-header-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 20px 32px;
-  margin-bottom: clamp(28px, 4vw, 40px);
-}
-
-.location-media-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  align-items: stretch;
-}
-
+/* Ubicación (foto editorial de la barraca) */
 .venue-photo-frame {
   position: relative;
   margin: 0;
-  height: 360px;
-  overflow: hidden;
-  border: 1px solid var(--border-strong);
-  background: var(--bg-stone);
+  padding: 8px;
+  background: var(--bg-ground);
+  border: 1px solid var(--border);
+  box-shadow: 0 14px 36px rgba(42, 35, 29, 0.06);
 }
 
 .venue-photo {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
   object-position: center 55%;
   filter: saturate(0.86) sepia(0.08) brightness(0.98) contrast(0.97);
@@ -1359,10 +1349,10 @@ img {
 
 .venue-photo-caption {
   position: absolute;
-  left: 14px;
-  bottom: 14px;
+  left: 22px;
+  bottom: 22px;
   padding: 5px 10px;
-  background: rgba(250, 247, 242, 0.9);
+  background: rgba(250, 247, 242, 0.92);
   border: 1px solid var(--border);
   font-family: var(--font-sans);
   font-size: 0.7rem;
@@ -1390,7 +1380,203 @@ img {
 }
 
 .location-cta-wrap {
-  margin-top: 0;
+  margin-top: 26px;
+}
+
+/* Cómo llegar: 3 opciones compactas expandibles con animación */
+.getting-there-split {
+  align-items: start;
+}
+
+.expand-hint {
+  margin: 12px 0 0;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accordion-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-left: 3px solid transparent;
+  transition: border-color 280ms var(--ease), box-shadow 320ms var(--ease), transform 280ms var(--ease);
+}
+
+.accordion-card:hover {
+  border-color: var(--border-strong);
+  border-left-color: var(--accent);
+  box-shadow: 0 10px 26px rgba(42, 35, 29, 0.05);
+}
+
+.accordion-card.is-open {
+  border-color: var(--border-strong);
+  border-left-color: var(--accent);
+  box-shadow: 0 14px 32px rgba(42, 35, 29, 0.06);
+}
+
+.accordion-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+  color: var(--ink);
+  font: inherit;
+}
+
+.accordion-head-main {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.accordion-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+.accordion-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.38rem, 2.2vw, 1.65rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.accordion-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.accordion-cue-text {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.accordion-icon {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(160, 58, 43, 0.35);
+  background: var(--accent-tint);
+  flex-shrink: 0;
+  transition: background-color 260ms var(--ease), border-color 260ms var(--ease), transform 340ms var(--ease);
+}
+
+.accordion-icon::before,
+.accordion-icon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: var(--accent);
+  transition: transform 320ms var(--ease), background-color 260ms ease, opacity 240ms ease;
+}
+
+.accordion-icon::before {
+  width: 12px;
+  height: 1.5px;
+  transform: translate(-50%, -50%);
+}
+
+.accordion-icon::after {
+  width: 1.5px;
+  height: 12px;
+  transform: translate(-50%, -50%);
+}
+
+.accordion-card:hover .accordion-icon {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.accordion-card:hover .accordion-icon::before,
+.accordion-card:hover .accordion-icon::after {
+  background: var(--bg-white);
+}
+
+.accordion-card.is-open .accordion-icon {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: rotate(180deg);
+}
+
+.accordion-card.is-open .accordion-icon::before {
+  background: var(--bg-white);
+}
+
+.accordion-card.is-open .accordion-icon::after {
+  background: var(--bg-white);
+  transform: translate(-50%, -50%) scaleY(0);
+  opacity: 0;
+}
+
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 380ms var(--ease), opacity 300ms ease;
+}
+
+.accordion-panel[hidden] {
+  display: grid;
+  pointer-events: none;
+}
+
+.accordion-card.is-open .accordion-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.accordion-panel-inner {
+  overflow: hidden;
+  padding: 0 22px;
+  transition: padding 380ms var(--ease);
+}
+
+.accordion-card.is-open .accordion-panel-inner {
+  padding: 0 22px 22px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.accordion-panel-inner p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+}
+
+.accordion-actions {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.accordion-actions .map-link-btn {
+  flex: 1 1 200px;
 }
 
 .mode-card {
@@ -1539,7 +1725,7 @@ img {
 }
 
 .rsvp-form {
-  background: var(--bg-white);
+  background: var(--bg-ground);
   border: 1px solid var(--border);
   border-top: 2.5px solid var(--accent);
   padding: clamp(26px, 4vw, 44px);
@@ -1825,8 +2011,7 @@ img {
   .editorial-split,
   .timeline-grid,
   .rsvp-layout,
-  .three-col-editorial,
-  .location-media-grid {
+  .three-col-editorial {
     grid-template-columns: 1fr;
   }
 
@@ -1837,10 +2022,6 @@ img {
 
   .editorial-portrait {
     max-width: 380px;
-  }
-
-  .venue-photo-frame {
-    height: 320px;
   }
 
   .dress-photo-frame {
@@ -1909,12 +2090,16 @@ img {
     font-size: 0.82rem;
   }
 
-  .map-frame-live {
-    height: 300px;
+  .accordion-trigger {
+    padding: 15px 16px;
   }
 
-  .venue-photo-frame {
-    height: 240px;
+  .accordion-cue-text {
+    display: none;
+  }
+
+  .accordion-card.is-open .accordion-panel-inner {
+    padding: 14px 16px 18px;
   }
 
   .hero-photo {
