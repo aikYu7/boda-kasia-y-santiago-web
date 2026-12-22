@@ -1868,6 +1868,29 @@ img {
     grid-template-columns: 1fr;
   }
 
+  .hero .eyebrow-row {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero .eyebrow-row .red-hairline,
+  .hero .eyebrow-sep {
+    display: none;
+  }
+
+  .hero .eyebrow {
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  .hero .eyebrow-years {
+    display: block;
+    margin-top: 2px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.22em;
+  }
+
   .brand-names {
     white-space: nowrap;
     font-size: clamp(1.06rem, 4.3vw, 1.32rem);
