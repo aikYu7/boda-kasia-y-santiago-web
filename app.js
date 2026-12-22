@@ -30,6 +30,7 @@ const TRANSLATIONS = {
     "countdown.days": "días",
     "countdown.hours": "horas",
     "countdown.mins": "min",
+    "countdown.secs": "seg",
     "marquee.line": "NUESTRA BODA · 20 ANIVERSARIO · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · ARROCES · TARDEO · ORXATA · 26 JUNIO 2027 ·\u00A0",
     "welcome.title": "Bienvenidos",
     "welcome.body": "Veinte años después de empezar este camino entre Valencia y Varsovia, queremos celebrarlo como se merece: casándonos y brindando con nuestra familia y amigos en la Albufera, sin prisas, entre arrozales, música y buena mesa.",
@@ -161,6 +162,7 @@ const TRANSLATIONS = {
     "countdown.days": "dies",
     "countdown.hours": "hores",
     "countdown.mins": "min",
+    "countdown.secs": "seg",
     "marquee.line": "LA NOSTRA BODA · 20 ANIVERSARI · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · ARROSSOS · TARDEO · ORXATA · 26 JUNY 2027 ·\u00A0",
     "welcome.title": "Benvinguts",
     "welcome.body": "Vint anys després de començar este camí entre València i Varsòvia, volem celebrar-ho com toca: casant-nos i brindant amb la nostra família i amics a l’Albufera, sense presses, entre arrossars, música i bona taula.",
@@ -292,6 +294,7 @@ const TRANSLATIONS = {
     "countdown.days": "dni",
     "countdown.hours": "godz",
     "countdown.mins": "min",
+    "countdown.secs": "sek",
     "marquee.line": "NASZ ŚLUB · 20. ROCZNICA · VALÈNCIA ↔ WARSZAWA · BARRACA FANG I PALLÚS · RYŻE · TARDEO · HORCHATA · 26 CZERWCA 2027 ·\u00A0",
     "welcome.title": "Witajcie",
     "welcome.body": "Dwadzieścia lat po rozpoczęciu naszej wspólnej drogi między Walencją a Warszawą chcemy świętować tak, jak należy: biorąc ślub i wznosząc toast z rodziną i przyjaciółmi nad Albuferą — bez pośpiechu, wśród pól ryżowych, muzyki i pysznego jedzenia.",
@@ -1195,7 +1198,8 @@ function initCountdown() {
   const daysEl = document.getElementById("cd-days");
   const hoursEl = document.getElementById("cd-hours");
   const minsEl = document.getElementById("cd-mins");
-  if (!daysEl || !hoursEl || !minsEl) return;
+  const secsEl = document.getElementById("cd-secs");
+  if (!daysEl || !hoursEl || !minsEl || !secsEl) return;
 
   const targetDate = new Date("2027-06-26T12:00:00+02:00").getTime();
 
@@ -1204,14 +1208,16 @@ function initCountdown() {
     const days = Math.floor(diff / (1000 * 60 * 60 * 24));
     const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
     const mins = Math.floor((diff / (1000 * 60)) % 60);
+    const secs = Math.floor((diff / 1000) % 60);
 
     daysEl.textContent = String(days);
     hoursEl.textContent = String(hours).padStart(2, "0");
     minsEl.textContent = String(mins).padStart(2, "0");
+    secsEl.textContent = String(secs).padStart(2, "0");
   }
 
   update();
-  setInterval(update, 30000);
+  setInterval(update, 1000);
 }
 
 /* ==========================================================================
