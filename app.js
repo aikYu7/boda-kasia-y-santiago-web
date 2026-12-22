@@ -913,6 +913,12 @@ function initFlowThread() {
     }
   }
 
+  // Tarjetas virtuales invisibles: el hilo se oculta al pasar por detrás de estos bloques de texto
+  // sin modificar colores, fondos ni bordes del diseño.
+  const maskTargets = Array.from(
+    document.querySelectorAll("#welcome-statement, #plan .timeline-sticky, #plan .timeline-track-wrap")
+  );
+
   function draw() {
     ctx.clearRect(0, 0, w, h);
     for (const th of threads) {
@@ -927,6 +933,23 @@ function initFlowThread() {
       ctx.lineWidth = th.lineWidth;
       ctx.lineCap = "round";
       ctx.stroke();
+    }
+
+    if (maskTargets.length) {
+      ctx.save();
+      ctx.globalCompositeOperation = "destination-out";
+      for (const el of maskTargets) {
+        const r = el.getBoundingClientRect();
+        if (r.bottom < -20 || r.top > h + 20 || r.width === 0 || r.height === 0) continue;
+        // Borde suavemente difuminado para que el corte del hilo se sienta natural
+        ctx.fillStyle = "rgba(0, 0, 0, 0.35)";
+        ctx.fillRect(r.left - 12, r.top - 10, r.width + 24, r.height + 20);
+        ctx.fillStyle = "rgba(0, 0, 0, 0.65)";
+        ctx.fillRect(r.left - 7, r.top - 6, r.width + 14, r.height + 12);
+        ctx.fillStyle = "rgba(0, 0, 0, 1)";
+        ctx.fillRect(r.left - 3, r.top - 3, r.width + 6, r.height + 6);
+      }
+      ctx.restore();
     }
   }
 
